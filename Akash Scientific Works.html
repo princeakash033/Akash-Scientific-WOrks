@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akash Scientific Instruments Works | Lab Equipment & Supplies</title>
+    <style>
+        :root {
+            --primary-blue: #2874f0;
+            --primary-dark: #1c54b2;
+            --accent-yellow: #ffe500;
+            --accent-orange: #fb641b;
+            --green-badge: #388e3c;
+            --bg-gray: #f1f3f6;
+            --text-dark: #212121;
+            --text-muted: #878787;
+            --border-color: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-gray);
+            color: var(--text-dark);
+        }
+
+        /* --- TOP NAVBAR (FLIPKART STYLE) --- */
+        header {
+            background-color: var(--primary-blue);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+        }
+
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 20px;
+            gap: 20px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: white;
+            min-width: 245px;
+        }
+
+        .brand-logo svg {
+            width: 240px;
+            height: 52px;
+            display: block;
+            flex-shrink: 0;
+        }
+
+        .search-bar {
+            flex: 1;
+            display: flex;
+            background: white;
+            border-radius: 2px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            max-width: 540px;
+        }
+
+        .search-bar input {
+            width: 100%;
+            border: none;
+            padding: 10px 16px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-bar button {
+            background: white;
+            border: none;
+            padding: 0 16px;
+            color: var(--primary-blue);
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .btn-login {
+            background: white;
+            color: var(--primary-blue);
+            border: none;
+            padding: 6px 24px;
+            font-weight: 600;
+            font-size: 14px;
+            border-radius: 2px;
+            cursor: pointer;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .cart-badge {
+            background: var(--accent-orange);
+            color: white;
+            font-size: 11px;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        /* --- CATEGORY BAR --- */
+        .category-bar {
+            background: white;
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+
+        .category-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 10px;
+            overflow-x: auto;
+        }
+
+        .category-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            padding: 4px 12px;
+            transition: color 0.2s;
+            min-width: 110px;
+            text-align: center;
+        }
+
+        .category-item:hover, .category-item.active {
+            color: var(--primary-blue);
+        }
+
+        .cat-icon {
+            font-size: 26px;
+            margin-bottom: 6px;
+        }
+
+        .cat-name {
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* --- HERO BANNER --- */
+        .banner-wrapper {
+            max-width: 1280px;
+            margin: 12px auto;
+            padding: 0 12px;
+        }
+
+        .hero-banner {
+            background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+            color: white;
+            border-radius: 4px;
+            padding: 32px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .hero-text h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .hero-text p {
+            font-size: 15px;
+            opacity: 0.92;
+        }
+
+        .hero-tag {
+            background: var(--accent-yellow);
+            color: var(--text-dark);
+            padding: 4px 10px;
+            font-size: 12px;
+            font-weight: 700;
+            border-radius: 2px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .hero-graphic {
+            font-size: 64px;
+        }
+
+        /* --- MAIN LAYOUT (SIDEBAR + PRODUCTS) --- */
+        .main-container {
+            max-width: 1280px;
+            margin: 12px auto 40px;
+            padding: 0 12px;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 14px;
+        }
+
+        /* --- FILTERS SIDEBAR --- */
+        .sidebar {
+            background: white;
+            padding: 16px;
+            border-radius: 2px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            height: fit-content;
+        }
+
+        .sidebar h3 {
+            font-size: 17px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 14px;
+        }
+
+        .filter-group {
+            margin-bottom: 18px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 14px;
+        }
+
+        .filter-group h4 {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+
+        .filter-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        /* --- PRODUCT SECTION --- */
+        .products-area {
+            background: white;
+            padding: 16px;
+            border-radius: 2px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+
+        .products-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .products-header h2 {
+            font-size: 18px;
+        }
+
+        .sort-options {
+            display: flex;
+            gap: 14px;
+            font-size: 14px;
+        }
+
+        .sort-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            color: var(--text-dark);
+            padding-bottom: 4px;
+        }
+
+        .sort-btn.active {
+            color: var(--primary-blue);
+            font-weight: 600;
+            border-bottom: 2px solid var(--primary-blue);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+            gap: 16px;
+        }
+
+        .product-card {
+            border: 1px solid #f0f0f0;
+            border-radius: 4px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: box-shadow 0.2s, transform 0.2s;
+            background: white;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+            transform: translateY(-2px);
+        }
+
+        .product-img {
+            height: 150px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 58px;
+            margin-bottom: 12px;
+            position: relative;
+        }
+
+        .assured-tag {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            background: #eef4ff;
+            color: var(--primary-blue);
+            font-size: 10px;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 2px;
+            border: 1px solid #c5d9ff;
+        }
+
+        .product-category {
+            font-size: 11px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .product-title {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+            line-height: 1.35;
+        }
+
+        .rating-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .rating-badge {
+            background: var(--green-badge);
+            color: white;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+
+        .rating-count {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .price-row {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .current-price {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .original-price {
+            font-size: 13px;
+            color: var(--text-muted);
+            text-decoration: line-through;
+        }
+
+        .discount-text {
+            font-size: 12px;
+            color: var(--green-badge);
+            font-weight: 600;
+        }
+
+        .btn-add-cart {
+            width: 100%;
+            background: var(--accent-yellow);
+            color: var(--text-dark);
+            border: none;
+            padding: 10px;
+            font-weight: 600;
+            font-size: 13px;
+            border-radius: 2px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-add-cart:hover {
+            background: #3100f5;
+        }
+
+        /* --- SLIDE-OUT CART DRAWER --- */
+        .cart-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+            display: none;
+            justify-content: flex-end;
+            z-index: 2000;
+        }
+
+        .cart-overlay.open {
+            display: flex;
+        }
+
+        .cart-drawer {
+            background: white;
+            width: 100%;
+            max-width: 400px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            box-shadow: -4px 0 12px rgba(0,0,0,0.15);
+        }
+
+        .cart-header {
+            background: var(--primary-blue);
+            color: white;
+            padding: 16px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        .cart-items {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px 0;
+            gap: 10px;
+        }
+
+        .cart-item-info h4 {
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .cart-item-info p {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--green-badge);
+        }
+
+        .qty-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .qty-btn {
+            width: 26px;
+            height: 26px;
+            border: 1px solid var(--border-color);
+            background: #f9f9f9;
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .cart-footer {
+            padding: 16px 20px;
+            border-top: 1px solid var(--border-color);
+            background: #fafafa;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .btn-checkout {
+            width: 100%;
+            background: var(--accent-orange);
+            color: white;
+            border: none;
+            padding: 13px;
+            font-size: 15px;
+            font-weight: 700;
+            border-radius: 2px;
+            cursor: pointer;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #172337;
+            color: #d0d0d0;
+            padding: 36px 20px 20px;
+            font-size: 13px;
+        }
+
+        .footer-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #2c3b52;
+        }
+
+        .footer-col h4 {
+            color: #878787;
+            font-size: 12px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .footer-col p, .footer-col a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .footer-bottom {
+            max-width: 1280px;
+            margin: 18px auto 0;
+            text-align: center;
+            color: #9e9e9e;
+        }
+
+        @media (max-width: 768px) {
+            .main-container {
+                grid-template-columns: 1fr;
+            }
+            .nav-container {
+                flex-wrap: wrap;
+            }
+            .search-bar {
+                order: 3;
+                max-width: 100%;
+                width: 100%;
+            }
+            .hero-graphic {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP HEADER WITH CUSTOM LOGO -->
+    <header>
+        <div class="nav-container">
+            <img src="images.jfif" alt="Akash Scientific Instruments Works Logo" style="width: 48px; height: 48px; border-radius: 4px; margin-right: 10px;">
+            <h2> Akash Scientific Instruments Works</h2>
+            </a>
+
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search for microscopes, borosilicate glassware, pH meters..." onkeyup="applyFilters()">
+                <button onclick="applyFilters()">🔍</button>
+            </div>
+
+            <div class="nav-actions">
+                <button class="btn-login" onclick="alert('Institutional & Bulk Buyer Portal Login')">Bulk Quote</button>
+                <span class="nav-link" onclick="toggleCart()">
+                    🛒 Cart <span class="cart-badge" id="cartCount">0</span>
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- CATEGORY STRIP -->
+    <nav class="category-bar">
+        <div class="category-container">
+            <div class="category-item active" onclick="filterCategory('All', this)">
+                <span class="cat-icon">🏛️</span>
+                <span class="cat-name">All Equipment</span>
+            </div>
+            <div class="category-item" onclick="filterCategory('Microscopes', this)">
+                <span class="cat-icon">🔬</span>
+                <span class="cat-name">Microscopes</span>
+            </div>
+            <div class="category-item" onclick="filterCategory('Glassware', this)">
+                <span class="cat-icon">🧪</span>
+                <span class="cat-name">Lab Glassware</span>
+            </div>
+            <div class="category-item" onclick="filterCategory('Analytical', this)">
+                <span class="cat-icon">⚖️</span>
+                <span class="cat-name">Analytical & Scales</span>
+            </div>
+            <div class="category-item" onclick="filterCategory('Heating', this)">
+                <span class="cat-icon">🔥</span>
+                <span class="cat-name">Heating & Stirrers</span>
+            </div>
+            <div class="category-item" onclick="filterCategory('Safety', this)">
+                <span class="cat-icon">🥽</span>
+                <span class="cat-name">Lab Safety & PPE</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO BANNER -->
+    <div class="banner-wrapper">
+        <div class="hero-banner">
+            <div class="hero-text">
+                <h1 class="hero-tag">AKASH SCIENTIFIC INSTRUMENTS WORKS</h1>
+                <h2> Laboratory Equipment & Glassware</h2>
+                <p>Providing high-quality scientific instruments, laboratory glassware, and chemicals for research and educational institutions. Trusted by labs across India.</p>      
+            </div>
+            <div class="hero-graphic">🔬🧪⚗️</div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-container">
+        <!-- SIDEBAR FILTERS -->
+        <aside class="sidebar">
+            <h3>Filters</h3>
+
+            <div class="filter-group">
+                <h4>Price Range</h4>
+                <label class="filter-option">
+                    <input type="radio" name="price" value="all" checked onchange="applyFilters()"> All Prices
+                </label>
+                <label class="filter-option">
+                    <input type="radio" name="price" value="under2000" onchange="applyFilters()"> Under ₹2,000
+                </label>
+                <label class="filter-option">
+                    <input type="radio" name="price" value="2000to10000" onchange="applyFilters()"> ₹2,000 – ₹10,000
+                </label>
+                <label class="filter-option">
+                    <input type="radio" name="price" value="above10000" onchange="applyFilters()"> Above ₹10,000
+                </label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Certification</h4>
+                <label class="filter-option">
+                    <input type="checkbox" id="isoFilter" onchange="applyFilters()"> NABL / ISO Calibrated Only
+                </label>
+            </div>
+        </aside>
+
+        <!-- PRODUCT LISTING AREA -->
+        <main class="products-area">
+            <div class="products-header">
+                <h2 id="sectionHeading">All Scientific Instruments (8 items)</h2>
+                <div class="sort-options">
+                    <span><strong>Sort By:</strong></span>
+                    <button class="sort-btn active" onclick="setSort('popular', this)">Popularity</button>
+                    <button class="sort-btn" onclick="setSort('low', this)">Price -- Low to High</button>
+                    <button class="sort-btn" onclick="setSort('high', this)">Price -- High to Low</button>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </main>
+    </div>
+
+    <!-- SLIDE-OUT CART DRAWER -->
+    <div class="cart-overlay" id="cartOverlay" onclick="closeCartOutside(event)">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h3>Your Lab Cart</h3>
+                <button class="close-cart" onclick="toggleCart()">✕</button>
+            </div>
+            <div class="cart-items" id="cartItemsContainer">
+                <p style="color:#878787; text-align:center; margin-top:40px;">Your cart is empty.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total Amount:</span>
+                    <span id="cartTotal">₹0</span>
+                </div>
+                <button class="btn-checkout" onclick="checkout()">PROCEED TO ORDER / PO</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>About Us</h4>
+                <h1><strong>Akash Scientific Instruments Works</strong></h1>
+                <p>All Instruments Supply & Service Provider and  Laboratory Chemicals & Glassware</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <h2>Vijayawada, Bhavanipuram, Andhra Pradesh- 520012, India </h2>
+                <h2>Phone: +91 8121338866</h2>
+                <h2>Email: akashscientificworks@gmail.com</h2>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Akash Scientific Instruments Works. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        const products = [
+            {
+                id: 1,
+                name: " Binocular Research Microscope (LED, 1000x)",
+                category: "Microscopes",
+                price: 14500,
+                mrp: 18900,
+                rating: 4.8,
+                reviews: 312,
+                icon: "🔬",
+                iso: true
+            },
+            {
+                id: 2,
+                name: "Borosilicate 3.3 Glass Beaker Set (50ml to 1000ml, Pack of 5)",
+                category: "Glassware",
+                price: 890,
+                mrp: 1250,
+                rating: 4.6,
+                reviews: 540,
+                icon: "🧪",
+                iso: true
+            },
+            {
+                id: 3,
+                name: "Digital Analytical Precision Balance (0.001g / 300g)",
+                category: "Analytical",
+                price: 11200,
+                mrp: 14500,
+                rating: 4.7,
+                reviews: 198,
+                icon: "⚖️",
+                iso: true
+            },
+            {
+                id: 4,
+                name: "Magnetic Stirrer with Ceramic Hot Plate (2L Capacity)",
+                category: "Heating",
+                price: 4850,
+                mrp: 6500,
+                rating: 4.5,
+                reviews: 276,
+                icon: "🔥",
+                iso: true
+            },
+            {
+                id: 5,
+                name: "Digital Tabletop pH Meter with ATC Electrode",
+                category: "Analytical",
+                price: 3400,
+                mrp: 4500,
+                rating: 4.4,
+                reviews: 164,
+                icon: "📟",
+                iso: true
+            },
+            {
+                id: 6,
+                name: "Class A Volumetric Flask & Burette Titration Kit",
+                category: "Glassware",
+                price: 1650,
+                mrp: 2200,
+                rating: 4.7,
+                reviews: 410,
+                icon: "⚗️",
+                iso: true
+            },
+            {
+                id: 7,
+                name: "Chemical Splash Safety Goggles & Nitrile Gloves Combo",
+                category: "Safety",
+                price: 599,
+                mrp: 950,
+                rating: 4.3,
+                reviews: 620,
+                icon: "🥽",
+                iso: false
+            },
+            {
+                id: 8,
+                name: "Digital Hot Air Oven (Thermostatic, 45 Liters)",
+                category: "Heating",
+                price: 16800,
+                mrp: 21000,
+                rating: 4.9,
+                reviews: 89,
+                icon: "🌡️",
+                iso: true
+            }
+        ];
+
+        let selectedCategory = 'All';
+        let currentSort = 'popular';
+        let cart = [];
+
+        function renderProducts(list) {
+            const grid = document.getElementById('productGrid');
+            const heading = document.getElementById('sectionHeading');
+            heading.textContent = `${selectedCategory === 'All' ? 'All Scientific Instruments' : selectedCategory} (${list.length} items)`;
+
+            if (list.length === 0) {
+                grid.innerHTML = `<p style="grid-column: 1/-1; text-align:center; padding:40px; color:#878787;">No matching laboratory instruments found.</p>`;
+                return;
+            }
+
+            grid.innerHTML = list.map(p => {
+                const discount = Math.round(((p.mrp - p.price) / p.mrp) * 100);
+                return `
+                    <div class="product-card">
+                        <div>
+                            <div class="product-img">
+                                ${p.iso ? '<span class="assured-tag">✔ Akash Assured</span>' : ''}
+                                ${p.icon}
+                            </div>
+                            <div class="product-category">${p.category}</div>
+                            <div class="product-title">${p.name}</div>
+                            <div class="rating-row">
+                                <span class="rating-badge">${p.rating} ★</span>
+                                <span class="rating-count">(${p.reviews})</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="current-price">₹${p.price.toLocaleString('en-IN')}</span>
+                                <span class="original-price">₹${p.mrp.toLocaleString('en-IN')}</span>
+                                <span class="discount-text">${discount}% off</span>
+                            </div>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(${p.id})">ADD TO CART</button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function filterCategory(category, element) {
+            selectedCategory = category;
+            document.querySelectorAll('.category-item').forEach(el => el.classList.remove('active'));
+            if (element) element.classList.add('active');
+            applyFilters();
+        }
+
+        function setSort(sortType, btn) {
+            currentSort = sortType;
+            document.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const search = document.getElementById('searchInput').value.toLowerCase();
+            const priceRange = document.querySelector('input[name="price"]:checked').value;
+            const isoOnly = document.getElementById('isoFilter').checked;
+
+            let filtered = products.filter(p => {
+                const matchesCat = selectedCategory === 'All' || p.category === selectedCategory;
+                const matchesSearch = p.name.toLowerCase().includes(search) || p.category.toLowerCase().includes(search);
+                const matchesIso = !isoOnly || p.iso;
+
+                let matchesPrice = true;
+                if (priceRange === 'under2000') matchesPrice = p.price < 2000;
+                else if (priceRange === '2000to10000') matchesPrice = p.price >= 2000 && p.price <= 10000;
+                else if (priceRange === 'above10000') matchesPrice = p.price > 10000;
+
+                return matchesCat && matchesSearch && matchesIso && matchesPrice;
+            });
+
+            if (currentSort === 'low') filtered.sort((a, b) => a.price - b.price);
+            else if (currentSort === 'high') filtered.sort((a, b) => b.price - a.price);
+            else filtered.sort((a, b) => b.reviews - a.reviews);
+
+            renderProducts(filtered);
+        }
+
+        function addToCart(productId) {
+            const item = products.find(p => p.id === productId);
+            const existing = cart.find(c => c.id === productId);
+
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...item, qty: 1 });
+            }
+            updateCartUI();
+        }
+
+        function changeQty(productId, delta) {
+            const index = cart.findIndex(c => c.id === productId);
+            if (index > -1) {
+                cart[index].qty += delta;
+                if (cart[index].qty <= 0) cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            document.getElementById('cartCount').textContent = totalItems;
+            document.getElementById('cartTotal').textContent = `₹${totalPrice.toLocaleString('en-IN')}`;
+
+            const container = document.getElementById('cartItemsContainer');
+            if (cart.length === 0) {
+                container.innerHTML = `<p style="color:#878787; text-align:center; margin-top:40px;">Your cart is empty.</p>`;
+                return;
+            }
+
+            container.innerHTML = cart.map(item => `
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <h4>${item.name}</h4>
+                        <p>₹${(item.price * item.qty).toLocaleString('en-IN')}</p>
+                    </div>
+                    <div class="qty-controls">
+                        <button class="qty-btn" onclick="changeQty(${item.id}, -1)">-</button>
+                        <span>${item.qty}</span>
+                        <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleCart() {
+            document.getElementById('cartOverlay').classList.toggle('open');
+        }
+
+        function closeCartOutside(e) {
+            if (e.target.id === 'cartOverlay') toggleCart();
+        }
+
+        function checkout() {
+            if (cart.length === 0) {
+                alert("Please add laboratory instruments to your cart first.");
+                return;
+            }
+            alert("Thank you for ordering from Akash Scientific Instruments Works! Your GST Proforma Invoice & Order Request has been generated.");
+            cart = [];
+            updateCartUI();
+            toggleCart();
+        }
+
+        renderProducts(products);
+    </script>
+</body>
+</html>
